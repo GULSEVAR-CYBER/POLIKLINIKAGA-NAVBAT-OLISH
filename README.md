@@ -1,2 +1,2 @@
-# Poliklinikaga-navbat-olish
+# POLIKLINIKAGA NAVBAT OLISH
 Bizning universitetdagi guruh 
